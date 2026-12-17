@@ -1,0 +1,301 @@
+Customer_ID,Gender,SeniorCitizen,Partner,Dependents,Tenure,PhoneService,InternetService,OnlineSecurity,TechSupport,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges
+11001,Female,0,No,No,2,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Electronic check,65.1,69.41
+11002,Female,0,Yes,Yes,16,Yes,Fiber optic,Yes,Yes,One year,Yes,Mailed check,68.9,1128.79
+11003,Male,1,No,No,14,Yes,Fiber optic,Yes,Yes,One year,Yes,Electronic check,69.2,1009.07
+11004,Female,1,No,Yes,46,Yes,Fiber optic,No,No,Month-to-month,Yes,Bank transfer,69.82,3187.46
+11005,Female,0,No,Yes,17,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,66.14,1116.27
+11006,Male,1,No,No,28,Yes,Fiber optic,No,No,Month-to-month,Yes,Mailed check,83.83,2330.45
+11007,Female,0,No,No,36,Yes,Fiber optic,No,No,One year,Yes,Electronic check,70.07,2505.03
+11008,Male,0,No,No,54,Yes,No,No internet service,No internet service,Two year,Yes,Credit card,51.27,2800.93
+11009,Male,1,Yes,Yes,37,Yes,DSL,Yes,No,Two year,Yes,Credit card,45.6,1693.69
+11010,Male,0,No,No,1,Yes,DSL,No,No,Two year,Yes,Mailed check,56.51,49.63
+11011,Female,0,No,Yes,50,Yes,No,No internet service,No internet service,Month-to-month,No,Mailed check,18.0,979.73
+11012,Female,0,No,No,31,Yes,DSL,No,Yes,Month-to-month,No,Credit card,61.81,1873.06
+11013,Female,0,No,Yes,8,No,No,No internet service,No internet service,Two year,No,Electronic check,18.0,160.44
+11014,Female,0,No,No,47,Yes,Fiber optic,No,No,Month-to-month,Yes,Credit card,70.47,3280.65
+11015,Male,0,No,Yes,19,Yes,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer,18.0,337.28
+11016,Male,0,No,Yes,33,Yes,Fiber optic,No,Yes,Month-to-month,No,Credit card,70.42,2328.45
+11017,Female,0,No,No,70,Yes,Fiber optic,Yes,Yes,One year,No,Electronic check,62.18,4378.11
+11018,Female,1,No,No,17,Yes,Fiber optic,No,No,One year,Yes,Electronic check,55.53,936.16
+11019,Female,0,Yes,No,64,Yes,Fiber optic,Yes,No,Two year,No,Electronic check,61.74,3940.41
+11020,Female,0,Yes,No,33,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Electronic check,83.5,2747.09
+11021,Male,0,No,No,68,Yes,DSL,No,No,Month-to-month,Yes,Electronic check,50.61,3408.9
+11022,Female,0,Yes,Yes,62,Yes,DSL,Yes,No,Month-to-month,No,Credit card,29.53,1850.06
+11023,Female,0,Yes,No,60,Yes,No,No internet service,No internet service,Two year,No,Electronic check,33.14,1997.12
+11024,Female,1,Yes,No,15,Yes,DSL,Yes,No,Month-to-month,No,Electronic check,34.3,527.58
+11025,Male,1,No,No,57,Yes,Fiber optic,No,Yes,Two year,Yes,Electronic check,73.92,4211.37
+11026,Female,0,No,No,26,Yes,Fiber optic,No,No,Month-to-month,Yes,Mailed check,71.64,1856.8
+11027,Female,1,No,No,66,Yes,DSL,No,No,Two year,No,Bank transfer,52.4,3493.39
+11028,Male,0,No,No,72,Yes,No,No internet service,No internet service,Two year,No,Electronic check,42.24,3071.81
+11029,Male,0,No,Yes,44,Yes,DSL,No,No,Month-to-month,Yes,Credit card,35.06,1584.92
+11030,Female,0,Yes,No,66,Yes,Fiber optic,No,Yes,One year,Yes,Credit card,72.33,4784.93
+11031,Male,0,Yes,No,38,No,Fiber optic,No,No,Month-to-month,Yes,Electronic check,80.12,3084.95
+11032,Female,1,Yes,No,2,Yes,DSL,Yes,No,Two year,Yes,Credit card,37.28,62.08
+11033,Female,0,Yes,No,63,Yes,DSL,No,No,Two year,No,Mailed check,36.05,2265.18
+11034,Male,0,No,No,38,No,Fiber optic,Yes,No,One year,Yes,Mailed check,61.55,2374.9
+11035,Female,0,Yes,Yes,3,Yes,DSL,No,Yes,Month-to-month,Yes,Credit card,48.9,171.99
+11036,Male,0,No,No,4,Yes,Fiber optic,No,Yes,Two year,Yes,Credit card,48.07,183.58
+11037,Female,0,No,No,52,Yes,Fiber optic,No,Yes,Two year,Yes,Mailed check,71.62,3692.69
+11038,Male,1,Yes,No,67,No,DSL,No,No,One year,Yes,Mailed check,28.1,1876.54
+11039,Female,0,No,No,50,Yes,DSL,Yes,No,Two year,Yes,Electronic check,60.52,3005.45
+11040,Male,0,No,No,32,Yes,DSL,No,No,Month-to-month,No,Mailed check,51.17,1689.02
+11041,Male,0,No,Yes,22,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Bank transfer,87.96,1957.87
+11042,Male,0,No,Yes,30,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Electronic check,73.03,2167.78
+11043,Female,0,No,No,23,Yes,DSL,No,Yes,Month-to-month,Yes,Credit card,41.34,919.54
+11044,Male,0,No,No,19,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Bank transfer,55.42,1029.55
+11045,Female,0,No,No,9,Yes,Fiber optic,No,No,One year,Yes,Electronic check,67.87,594.04
+11046,Male,0,Yes,Yes,41,No,Fiber optic,No,No,Month-to-month,No,Credit card,64.64,2645.12
+11047,Male,0,No,Yes,15,Yes,DSL,No,No,Month-to-month,Yes,Bank transfer,59.23,921.94
+11048,Female,0,No,Yes,10,Yes,DSL,Yes,No,One year,Yes,Electronic check,33.86,309.57
+11049,Female,0,Yes,No,20,Yes,DSL,Yes,Yes,Two year,Yes,Bank transfer,69.25,1453.7
+11050,Male,0,Yes,Yes,58,Yes,Fiber optic,Yes,Yes,Two year,Yes,Credit card,80.3,4628.95
+11051,Male,0,Yes,Yes,41,No,Fiber optic,No,Yes,Month-to-month,Yes,Credit card,62.56,2522.59
+11052,Female,0,Yes,No,35,Yes,DSL,Yes,Yes,Two year,Yes,Electronic check,66.57,2380.73
+11053,Female,0,Yes,No,43,Yes,DSL,Yes,No,Month-to-month,Yes,Bank transfer,35.6,1570.54
+11054,Female,0,Yes,No,41,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Credit card,67.47,2760.68
+11055,Male,0,No,Yes,36,Yes,DSL,No,No,One year,No,Credit card,29.68,1080.0
+11056,Female,1,No,No,61,Yes,Fiber optic,No,No,Month-to-month,Yes,Electronic check,87.16,5328.89
+11057,Male,1,No,No,53,Yes,Fiber optic,Yes,No,Two year,No,Mailed check,45.23,2401.36
+11058,Female,0,Yes,No,13,Yes,DSL,No,No,Month-to-month,Yes,Credit card,27.71,321.4
+11059,Male,0,No,Yes,59,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Electronic check,57.38,3311.16
+11060,Female,0,Yes,Yes,12,Yes,DSL,No,No,Month-to-month,No,Mailed check,60.87,705.07
+11061,Female,1,Yes,No,5,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Bank transfer,76.46,436.78
+11062,Male,0,No,Yes,30,Yes,DSL,No,No,Month-to-month,No,Bank transfer,46.46,1449.6
+11063,Male,0,No,No,28,Yes,Fiber optic,No,No,Month-to-month,No,Bank transfer,77.23,2154.5
+11064,Female,0,No,No,57,Yes,Fiber optic,Yes,Yes,Month-to-month,No,Electronic check,63.62,3597.32
+11065,Female,0,No,Yes,50,Yes,DSL,No,Yes,One year,Yes,Credit card,50.07,2511.8
+11066,Female,0,No,Yes,4,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,84.82,352.45
+11067,Male,0,No,Yes,36,Yes,Fiber optic,Yes,No,One year,Yes,Credit card,62.04,2251.48
+11068,Female,0,No,No,58,Yes,No,No internet service,No internet service,One year,No,Mailed check,18.0,968.19
+11069,Male,1,Yes,Yes,53,Yes,DSL,Yes,No,Month-to-month,Yes,Electronic check,50.64,2778.89
+11070,Female,0,Yes,No,36,Yes,DSL,Yes,No,Month-to-month,No,Credit card,53.88,1973.77
+11071,Male,0,No,Yes,44,Yes,DSL,No,No,One year,No,Credit card,46.33,2032.38
+11072,Male,1,No,No,41,Yes,No,No internet service,No internet service,Two year,Yes,Mailed check,32.04,1292.11
+11073,Female,0,Yes,No,16,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,62.58,1030.98
+11074,Female,1,Yes,No,41,Yes,DSL,Yes,No,Two year,No,Bank transfer,46.53,1922.61
+11075,Male,1,Yes,No,49,Yes,Fiber optic,No,No,Month-to-month,No,Credit card,69.49,3408.01
+11076,Female,0,No,No,4,No,DSL,No,No,Month-to-month,Yes,Electronic check,48.45,207.54
+11077,Female,0,Yes,No,50,Yes,Fiber optic,No,No,Month-to-month,Yes,Credit card,84.36,4214.58
+11078,Female,0,No,No,18,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,69.43,1261.88
+11079,Female,0,Yes,No,0,Yes,Fiber optic,No,No,Month-to-month,Yes,Bank transfer,61.35,0.0
+11080,Female,0,Yes,Yes,55,Yes,Fiber optic,No,Yes,Month-to-month,No,Mailed check,71.34,3933.77
+11081,Female,0,Yes,No,28,Yes,DSL,Yes,No,Month-to-month,No,Electronic check,57.11,1607.7
+11082,Female,0,No,Yes,30,Yes,Fiber optic,No,Yes,One year,Yes,Credit card,74.29,2270.51
+11083,Female,0,Yes,No,45,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,73.63,3265.24
+11084,Female,0,Yes,Yes,40,Yes,DSL,Yes,Yes,Two year,Yes,Credit card,27.02,1057.0
+11085,Female,0,No,Yes,45,Yes,No,No internet service,No internet service,Two year,No,Electronic check,18.0,810.8
+11086,Male,0,No,No,68,Yes,Fiber optic,Yes,No,Month-to-month,No,Electronic check,80.3,5438.72
+11087,Female,0,Yes,No,47,Yes,No,No internet service,No internet service,Month-to-month,Yes,Credit card,25.27,1175.63
+11088,Male,0,No,No,3,Yes,Fiber optic,No,No,Month-to-month,Yes,Bank transfer,64.74,232.86
+11089,Male,0,Yes,No,16,Yes,DSL,No,No,Two year,Yes,Electronic check,53.33,848.84
+11090,Male,0,No,No,32,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Bank transfer,88.13,2765.21
+11091,Male,0,Yes,No,34,Yes,Fiber optic,Yes,No,Month-to-month,No,Electronic check,81.96,2774.02
+11092,Female,1,No,No,26,Yes,DSL,No,No,Two year,Yes,Credit card,56.55,1471.96
+11093,Male,0,No,No,13,No,Fiber optic,No,No,Month-to-month,Yes,Electronic check,54.36,707.86
+11094,Female,0,No,Yes,7,Yes,DSL,Yes,No,Month-to-month,Yes,Bank transfer,35.92,268.11
+11095,Female,1,No,No,10,Yes,DSL,No,Yes,Two year,No,Electronic check,18.0,194.23
+11096,Male,0,Yes,No,69,Yes,No,No internet service,No internet service,Two year,No,Bank transfer,27.6,1900.38
+11097,Female,1,No,No,28,No,DSL,Yes,No,Month-to-month,Yes,Credit card,58.3,1596.71
+11098,Female,0,Yes,Yes,70,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Credit card,79.28,5536.52
+11099,Male,0,Yes,Yes,24,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Mailed check,73.11,1735.84
+11100,Male,0,No,Yes,22,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Electronic check,63.15,1380.77
+11101,Male,0,No,No,35,Yes,DSL,No,No,Month-to-month,Yes,Electronic check,38.23,1358.74
+11102,Male,1,No,No,69,Yes,Fiber optic,No,Yes,Month-to-month,No,Credit card,55.1,3813.72
+11103,Male,0,No,No,41,Yes,Fiber optic,Yes,No,One year,Yes,Electronic check,63.04,2609.32
+11104,Female,0,No,Yes,2,Yes,No,No internet service,No internet service,One year,Yes,Bank transfer,18.0,24.48
+11105,Female,0,No,No,19,Yes,DSL,Yes,Yes,Two year,Yes,Mailed check,66.07,1300.61
+11106,Female,1,No,No,71,Yes,DSL,No,Yes,Two year,No,Credit card,29.37,2105.56
+11107,Female,0,No,No,11,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Mailed check,62.64,692.36
+11108,Male,0,Yes,No,61,Yes,DSL,No,No,Month-to-month,Yes,Bank transfer,21.77,1345.79
+11109,Male,1,No,Yes,67,Yes,Fiber optic,No,Yes,Month-to-month,No,Credit card,68.56,4573.16
+11110,Male,0,No,No,15,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Credit card,64.97,911.31
+11111,Male,0,No,No,40,Yes,Fiber optic,Yes,No,Month-to-month,No,Bank transfer,60.72,2410.54
+11112,Male,0,Yes,Yes,43,Yes,No,No internet service,No internet service,One year,No,Credit card,18.0,796.42
+11113,Female,0,Yes,No,57,Yes,Fiber optic,No,No,Month-to-month,No,Bank transfer,65.03,3709.09
+11114,Female,0,Yes,No,58,Yes,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.0,1039.89
+11115,Female,0,Yes,No,4,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Electronic check,63.36,228.0
+11116,Male,1,No,Yes,23,Yes,DSL,Yes,No,Two year,No,Bank transfer,68.49,1516.58
+11117,Male,0,Yes,Yes,68,Yes,Fiber optic,No,Yes,One year,Yes,Bank transfer,67.07,4603.24
+11118,Female,0,Yes,No,25,Yes,Fiber optic,No,No,Month-to-month,Yes,Electronic check,71.39,1778.62
+11119,Female,0,No,Yes,17,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,293.11
+11120,Female,0,Yes,No,45,Yes,DSL,Yes,No,Two year,Yes,Bank transfer,35.59,1581.26
+11121,Female,0,Yes,No,14,Yes,DSL,No,No,Month-to-month,Yes,Electronic check,44.72,663.78
+11122,Male,0,No,No,10,Yes,Fiber optic,Yes,No,One year,No,Bank transfer,95.05,976.91
+11123,Male,0,No,No,58,Yes,DSL,No,No,One year,No,Bank transfer,41.55,2380.93
+11124,Male,1,No,No,8,No,Fiber optic,No,Yes,One year,Yes,Mailed check,69.34,589.63
+11125,Female,0,No,Yes,65,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,55.06,3574.5
+11126,Female,0,No,Yes,18,Yes,DSL,No,Yes,Two year,No,Mailed check,18.0,305.68
+11127,Male,0,Yes,No,7,Yes,DSL,No,Yes,Month-to-month,Yes,Mailed check,35.52,239.85
+11128,Female,0,No,No,54,No,Fiber optic,No,Yes,Month-to-month,No,Bank transfer,93.57,5029.2
+11129,Female,0,No,No,12,Yes,DSL,No,No,Month-to-month,Yes,Bank transfer,52.14,586.11
+11130,Female,1,No,No,26,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Credit card,84.69,2225.25
+11131,Female,0,Yes,No,25,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Electronic check,60.83,1514.06
+11132,Female,0,Yes,Yes,37,Yes,Fiber optic,Yes,No,Two year,Yes,Bank transfer,36.72,1377.08
+11133,Female,0,Yes,Yes,34,Yes,Fiber optic,Yes,No,Two year,Yes,Electronic check,51.7,1766.26
+11134,Female,0,No,No,14,Yes,DSL,No,Yes,Month-to-month,Yes,Credit card,49.76,713.16
+11135,Male,0,No,Yes,17,Yes,Fiber optic,Yes,No,Two year,Yes,Electronic check,67.85,1092.09
+11136,Male,0,Yes,No,14,Yes,DSL,Yes,No,Two year,Yes,Bank transfer,44.87,602.25
+11137,Male,0,No,Yes,4,Yes,DSL,Yes,No,Month-to-month,Yes,Bank transfer,38.64,171.63
+11138,Female,0,No,No,47,Yes,No,No internet service,No internet service,One year,No,Electronic check,31.28,1431.75
+11139,Male,0,No,Yes,34,Yes,DSL,No,No,Two year,No,Credit card,38.98,1336.64
+11140,Male,0,Yes,No,7,Yes,DSL,Yes,Yes,Two year,Yes,Electronic check,48.69,299.14
+11141,Female,0,No,Yes,24,Yes,No,No internet service,No internet service,Month-to-month,No,Electronic check,22.34,536.75
+11142,Female,0,No,No,48,Yes,DSL,Yes,No,Two year,Yes,Bank transfer,40.58,1996.04
+11143,Male,0,No,No,20,Yes,DSL,No,Yes,One year,Yes,Mailed check,34.42,711.73
+11144,Female,0,No,No,29,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Electronic check,59.87,1680.77
+11145,Female,0,No,Yes,54,Yes,Fiber optic,No,No,Month-to-month,Yes,Electronic check,87.48,4749.56
+11146,Female,0,Yes,No,49,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,33.35,1688.79
+11147,Female,0,No,No,51,No,Fiber optic,No,No,Month-to-month,No,Credit card,77.24,4023.39
+11148,Female,0,Yes,Yes,27,Yes,No,No internet service,No internet service,Month-to-month,No,Bank transfer,18.0,500.25
+11149,Female,1,No,No,35,Yes,DSL,Yes,No,Month-to-month,No,Electronic check,27.75,930.24
+11150,Male,1,No,No,61,No,Fiber optic,No,Yes,Two year,No,Mailed check,78.16,4780.67
+11151,Female,1,No,No,63,Yes,DSL,No,No,One year,Yes,Credit card,55.86,3566.89
+11152,Male,0,No,No,4,Yes,No,No internet service,No internet service,Month-to-month,Yes,Credit card,21.65,80.98
+11153,Female,0,Yes,No,61,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,1129.29
+11154,Male,0,Yes,No,65,Yes,DSL,Yes,No,Month-to-month,Yes,Bank transfer,27.43,1757.94
+11155,Male,0,No,No,68,Yes,Fiber optic,Yes,No,Month-to-month,No,Electronic check,75.41,5138.97
+11156,Female,1,Yes,No,19,Yes,Fiber optic,Yes,No,One year,Yes,Electronic check,79.23,1430.75
+11157,Female,0,Yes,No,36,Yes,DSL,No,No,Month-to-month,Yes,Credit card,36.85,1298.12
+11158,Male,0,No,Yes,3,Yes,Fiber optic,No,No,Two year,Yes,Credit card,55.85,167.36
+11159,Female,1,Yes,No,8,Yes,No,No internet service,No internet service,Month-to-month,No,Electronic check,34.89,268.24
+11160,Male,0,Yes,No,41,Yes,DSL,No,No,Month-to-month,Yes,Credit card,37.3,1490.18
+11161,Female,0,Yes,Yes,15,Yes,DSL,No,No,Two year,No,Bank transfer,66.35,980.24
+11162,Female,0,No,Yes,16,No,No,No internet service,No internet service,Month-to-month,Yes,Credit card,18.69,308.95
+11163,Female,0,Yes,Yes,21,Yes,Fiber optic,No,No,Month-to-month,Yes,Credit card,60.36,1265.0
+11164,Male,1,No,Yes,33,Yes,Fiber optic,No,No,Month-to-month,Yes,Mailed check,65.54,2164.69
+11165,Female,0,No,No,11,Yes,Fiber optic,Yes,No,One year,No,Credit card,60.36,685.92
+11166,Male,0,Yes,No,58,Yes,Fiber optic,No,Yes,Month-to-month,No,Electronic check,78.51,4543.55
+11167,Female,0,No,No,48,Yes,DSL,Yes,No,Two year,Yes,Mailed check,55.63,2711.0
+11168,Male,1,Yes,No,57,Yes,DSL,Yes,No,One year,Yes,Electronic check,58.06,3279.59
+11169,Male,1,No,No,67,Yes,Fiber optic,No,No,Two year,Yes,Credit card,67.21,4561.19
+11170,Male,1,Yes,No,43,Yes,Fiber optic,No,No,One year,Yes,Electronic check,59.52,2592.91
+11171,Female,1,Yes,No,26,Yes,Fiber optic,No,No,Two year,Yes,Mailed check,64.89,1676.49
+11172,Male,0,Yes,No,71,Yes,No,No internet service,No internet service,One year,Yes,Credit card,18.0,1269.32
+11173,Male,0,Yes,No,41,Yes,DSL,No,No,Month-to-month,No,Electronic check,62.6,2572.77
+11174,Female,1,No,No,33,Yes,No,No internet service,No internet service,One year,No,Electronic check,32.03,1074.86
+11175,Female,0,Yes,No,30,Yes,Fiber optic,No,No,One year,No,Electronic check,63.9,1949.89
+11176,Male,0,No,Yes,2,Yes,No,No internet service,No internet service,Month-to-month,No,Bank transfer,18.0,0.0
+11177,Female,0,Yes,No,69,Yes,DSL,No,No,One year,No,Electronic check,63.49,4393.94
+11178,Male,0,No,No,59,Yes,DSL,No,No,Month-to-month,No,Mailed check,46.64,2688.28
+11179,Female,0,No,No,51,Yes,Fiber optic,No,No,Month-to-month,Yes,Bank transfer,63.44,3230.02
+11180,Female,1,Yes,No,16,Yes,No,No internet service,No internet service,Month-to-month,Yes,Credit card,38.6,661.15
+11181,Male,0,No,No,67,Yes,No,No internet service,No internet service,Month-to-month,Yes,Credit card,18.0,1163.47
+11182,Male,0,No,Yes,12,Yes,Fiber optic,No,Yes,Month-to-month,No,Electronic check,61.17,686.1
+11183,Female,0,No,No,17,Yes,Fiber optic,No,No,Month-to-month,Yes,Credit card,62.23,1064.55
+11184,Male,0,No,No,5,No,DSL,Yes,No,Month-to-month,Yes,Credit card,29.2,187.63
+11185,Female,0,No,No,21,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Bank transfer,68.79,1454.33
+11186,Female,0,Yes,No,23,Yes,No,No internet service,No internet service,One year,Yes,Mailed check,18.0,356.86
+11187,Male,0,No,No,58,Yes,Fiber optic,No,No,Month-to-month,Yes,Electronic check,58.15,3322.28
+11188,Male,0,Yes,No,23,Yes,DSL,Yes,Yes,Two year,No,Bank transfer,36.55,843.51
+11189,Female,0,No,No,69,Yes,No,No internet service,No internet service,Two year,Yes,Mailed check,18.0,1206.62
+11190,Male,0,No,No,22,No,DSL,No,No,Month-to-month,No,Electronic check,34.93,772.63
+11191,Female,0,No,No,38,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Electronic check,67.97,2588.61
+11192,Male,0,No,No,43,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,63.13,2700.02
+11193,Male,0,Yes,Yes,60,No,Fiber optic,No,No,Month-to-month,Yes,Bank transfer,65.58,3989.01
+11194,Male,0,No,Yes,54,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Electronic check,93.25,5052.97
+11195,Female,1,Yes,No,63,Yes,Fiber optic,Yes,Yes,One year,No,Bank transfer,63.13,4013.74
+11196,Female,0,No,No,68,No,DSL,No,No,One year,No,Credit card,52.26,3581.25
+11197,Female,0,No,No,8,Yes,DSL,No,Yes,Month-to-month,No,Electronic check,53.62,424.5
+11198,Male,0,Yes,No,6,Yes,Fiber optic,No,No,One year,No,Electronic check,64.25,379.64
+11199,Male,0,No,Yes,32,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Electronic check,68.29,2176.21
+11200,Male,0,Yes,No,10,No,Fiber optic,No,No,Two year,Yes,Mailed check,65.25,672.92
+11201,Female,0,No,No,36,Yes,Fiber optic,No,No,Two year,Yes,Credit card,67.43,2407.99
+11202,Male,0,No,No,43,Yes,DSL,No,Yes,Month-to-month,No,Bank transfer,37.96,1684.11
+11203,Male,0,No,Yes,20,Yes,Fiber optic,No,No,Two year,No,Credit card,59.07,1159.01
+11204,Female,1,No,No,7,Yes,Fiber optic,No,Yes,Two year,No,Credit card,65.2,462.86
+11205,Female,0,Yes,No,70,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,41.34,2886.73
+11206,Female,1,Yes,No,27,Yes,Fiber optic,No,No,Month-to-month,Yes,Bank transfer,82.95,2226.2
+11207,Female,1,Yes,Yes,61,No,DSL,No,No,Two year,Yes,Mailed check,70.93,4391.92
+11208,Male,0,Yes,No,45,Yes,DSL,No,No,Month-to-month,Yes,Mailed check,47.04,2103.82
+11209,Male,0,Yes,No,48,Yes,DSL,No,No,Month-to-month,Yes,Electronic check,52.99,2534.17
+11210,Female,0,No,No,56,Yes,Fiber optic,No,No,One year,No,Mailed check,77.97,4346.55
+11211,Male,0,No,No,19,Yes,DSL,No,No,Month-to-month,Yes,Bank transfer,29.1,554.21
+11212,Female,0,Yes,Yes,15,Yes,DSL,No,Yes,Month-to-month,No,Bank transfer,56.14,839.05
+11213,Male,0,No,No,72,Yes,No,No internet service,No internet service,Two year,No,Electronic check,18.0,1262.42
+11214,Male,0,No,No,48,Yes,Fiber optic,No,No,Month-to-month,Yes,Electronic check,92.49,4426.73
+11215,Male,0,Yes,No,21,Yes,Fiber optic,No,No,Month-to-month,No,Bank transfer,62.74,1335.85
+11216,Male,0,No,No,47,Yes,Fiber optic,Yes,Yes,One year,Yes,Bank transfer,75.9,3598.02
+11217,Male,0,Yes,No,28,Yes,DSL,No,Yes,Month-to-month,No,Bank transfer,42.86,1200.77
+11218,Male,1,No,No,62,Yes,DSL,Yes,No,One year,Yes,Electronic check,71.36,4426.11
+11219,Female,0,No,No,37,Yes,No,No internet service,No internet service,One year,Yes,Electronic check,18.0,655.17
+11220,Male,0,Yes,Yes,22,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Credit card,78.98,1722.51
+11221,Male,0,Yes,No,50,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Bank transfer,72.52,3598.42
+11222,Male,1,No,No,54,Yes,No,No internet service,No internet service,Two year,No,Electronic check,24.85,1295.29
+11223,Female,0,Yes,No,27,Yes,DSL,No,No,Two year,No,Mailed check,47.75,1268.12
+11224,Female,0,No,No,54,Yes,Fiber optic,No,No,Month-to-month,No,Mailed check,57.0,3104.9
+11225,Male,1,No,No,17,Yes,DSL,Yes,No,Month-to-month,Yes,Bank transfer,18.0,293.27
+11226,Male,0,Yes,No,17,Yes,Fiber optic,No,No,Month-to-month,No,Electronic check,77.89,1313.8
+11227,Male,0,No,No,60,Yes,No,No internet service,No internet service,Two year,Yes,Bank transfer,18.0,1069.04
+11228,Male,0,No,Yes,45,Yes,DSL,Yes,Yes,Two year,Yes,Credit card,59.04,2693.93
+11229,Male,0,Yes,No,2,Yes,No,No internet service,No internet service,Month-to-month,No,Mailed check,24.22,20.59
+11230,Male,0,No,No,49,Yes,Fiber optic,Yes,Yes,Two year,No,Electronic check,79.4,3899.06
+11231,Male,0,No,No,22,Yes,Fiber optic,Yes,No,Month-to-month,No,Electronic check,74.62,1639.65
+11232,Female,0,No,No,20,Yes,DSL,Yes,No,Month-to-month,No,Electronic check,18.0,362.04
+11233,Male,0,Yes,No,30,Yes,Fiber optic,No,No,One year,Yes,Credit card,72.38,2178.69
+11234,Female,0,Yes,Yes,32,Yes,Fiber optic,No,No,Month-to-month,Yes,Credit card,60.88,1949.74
+11235,Male,1,No,Yes,65,Yes,DSL,No,Yes,One year,Yes,Electronic check,58.98,3857.5
+11236,Male,0,No,No,31,Yes,Fiber optic,No,No,Month-to-month,Yes,Credit card,72.09,2234.05
+11237,Male,0,Yes,Yes,21,Yes,DSL,No,No,Two year,Yes,Electronic check,52.24,1149.28
+11238,Male,0,No,No,56,Yes,No,No internet service,No internet service,Two year,Yes,Bank transfer,18.0,1009.33
+11239,Female,0,No,Yes,39,Yes,DSL,Yes,No,Month-to-month,Yes,Bank transfer,34.05,1276.8
+11240,Male,0,Yes,No,0,Yes,Fiber optic,No,No,Month-to-month,Yes,Mailed check,59.81,0.0
+11241,Male,0,No,No,46,Yes,Fiber optic,Yes,No,One year,No,Bank transfer,43.4,2008.22
+11242,Male,0,No,No,36,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Bank transfer,57.92,2085.95
+11243,Female,0,No,No,41,Yes,No,No internet service,No internet service,Two year,Yes,Electronic check,18.0,730.21
+11244,Male,0,No,Yes,13,Yes,No,No internet service,No internet service,One year,No,Credit card,18.0,170.56
+11245,Female,0,No,No,34,Yes,DSL,Yes,No,Month-to-month,No,Electronic check,46.4,1519.12
+11246,Female,0,No,No,47,Yes,Fiber optic,No,Yes,Two year,Yes,Electronic check,71.41,3405.63
+11247,Male,0,No,No,49,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Credit card,64.62,3148.74
+11248,Male,0,Yes,Yes,49,Yes,DSL,No,No,Month-to-month,No,Mailed check,39.01,1940.68
+11249,Male,0,Yes,No,72,Yes,Fiber optic,Yes,No,Month-to-month,No,Mailed check,53.63,3813.35
+11250,Male,0,No,No,36,Yes,DSL,No,No,Two year,Yes,Electronic check,41.19,1451.57
+11251,Male,0,No,No,31,Yes,No,No internet service,No internet service,Two year,Yes,Electronic check,18.0,578.36
+11252,Female,0,Yes,No,39,Yes,Fiber optic,No,No,Month-to-month,Yes,Electronic check,64.25,2502.52
+11253,Female,1,Yes,No,24,No,Fiber optic,No,Yes,Month-to-month,Yes,Mailed check,46.74,1137.93
+11254,Female,0,Yes,No,22,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Bank transfer,73.42,1614.74
+11255,Male,0,No,No,50,No,No,No internet service,No internet service,One year,No,Mailed check,18.0,893.77
+11256,Male,0,No,No,22,Yes,Fiber optic,No,No,Month-to-month,Yes,Credit card,69.52,1508.93
+11257,Male,0,No,No,54,Yes,Fiber optic,Yes,Yes,Month-to-month,Yes,Credit card,75.65,4049.1
+11258,Male,0,Yes,No,54,No,Fiber optic,Yes,Yes,Month-to-month,No,Electronic check,68.93,3764.54
+11259,Male,0,No,No,69,Yes,DSL,No,No,Month-to-month,Yes,Credit card,54.59,3813.7
+11260,Female,0,Yes,No,9,Yes,DSL,No,No,One year,Yes,Credit card,20.2,150.64
+11261,Female,0,Yes,Yes,26,Yes,DSL,No,No,Month-to-month,Yes,Credit card,39.09,983.11
+11262,Female,0,Yes,Yes,56,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Bank transfer,78.24,4370.83
+11263,Female,0,No,No,31,Yes,Fiber optic,No,No,Month-to-month,Yes,Electronic check,71.11,2214.65
+11264,Female,0,No,No,47,No,DSL,No,No,Month-to-month,No,Electronic check,67.18,3152.08
+11265,Male,0,Yes,Yes,53,Yes,No,No internet service,No internet service,Month-to-month,Yes,Credit card,40.45,2158.97
+11266,Male,0,Yes,No,64,Yes,DSL,Yes,No,Month-to-month,No,Mailed check,48.6,3108.61
+11267,Female,0,No,No,16,Yes,Fiber optic,No,No,Month-to-month,Yes,Credit card,61.98,988.18
+11268,Male,0,Yes,No,18,Yes,Fiber optic,Yes,No,Month-to-month,No,Bank transfer,53.5,1035.37
+11269,Male,0,No,No,34,Yes,Fiber optic,No,No,Month-to-month,Yes,Electronic check,59.29,2000.11
+11270,Female,0,Yes,Yes,36,Yes,DSL,No,No,One year,No,Mailed check,40.1,1492.84
+11271,Female,1,Yes,No,66,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Credit card,57.88,3863.55
+11272,Male,0,Yes,Yes,2,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Electronic check,53.98,123.08
+11273,Male,0,No,No,17,Yes,DSL,No,No,One year,Yes,Bank transfer,49.82,789.14
+11274,Female,0,Yes,Yes,66,Yes,Fiber optic,Yes,No,Month-to-month,Yes,Credit card,85.36,5634.67
+11275,Female,0,Yes,No,44,Yes,Fiber optic,Yes,No,Month-to-month,No,Electronic check,76.2,3337.32
+11276,Female,0,No,No,49,Yes,Fiber optic,No,No,Two year,Yes,Electronic check,61.13,2996.02
+11277,Female,0,Yes,No,18,Yes,Fiber optic,No,Yes,Month-to-month,Yes,Bank transfer,77.17,1357.14
+11278,Female,0,No,No,45,Yes,Fiber optic,No,No,Two year,No,Credit card,69.16,3134.88
+11279,Male,0,Yes,No,26,Yes,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,19.51,536.85
+11280,Male,0,No,No,53,Yes,Fiber optic,No,Yes,Two year,Yes,Electronic check,63.76,3414.51
+11281,Male,0,Yes,Yes,6,Yes,DSL,No,Yes,Two year,No,Electronic check,42.6,244.14
+11282,Male,0,No,No,20,No,Fiber optic,Yes,No,Month-to-month,No,Mailed check,72.81,1424.47
+11283,Female,0,No,No,47,No,DSL,No,Yes,Month-to-month,Yes,Electronic check,46.68,2204.32
+11284,Female,1,No,No,44,Yes,No,No internet service,No internet service,One year,Yes,Electronic check,18.0,844.68
+11285,Female,0,No,No,61,No,Fiber optic,Yes,No,Month-to-month,Yes,Credit card,55.68,3398.43
+11286,Male,0,Yes,No,58,Yes,DSL,No,Yes,Month-to-month,Yes,Electronic check,48.67,2836.48
+11287,Female,0,Yes,No,1,Yes,Fiber optic,No,No,Two year,No,Credit card,70.14,63.1
+11288,Male,0,No,Yes,6,Yes,DSL,No,No,One year,No,Credit card,41.24,232.35
+11289,Female,0,No,No,25,Yes,No,No internet service,No internet service,Two year,Yes,Bank transfer,18.0,469.75
+11290,Male,0,No,Yes,69,Yes,No,No internet service,No internet service,Two year,Yes,Bank transfer,35.01,2412.62
+11291,Male,0,No,No,34,No,Fiber optic,No,No,Two year,No,Electronic check,77.46,2645.86
+11292,Male,0,No,No,65,Yes,Fiber optic,No,Yes,One year,Yes,Bank transfer,41.15,2690.07
+11293,Female,0,No,No,4,Yes,Fiber optic,No,No,One year,No,Mailed check,81.07,334.73
+11294,Male,1,No,Yes,70,Yes,Fiber optic,Yes,Yes,Two year,Yes,Electronic check,62.49,4391.2
+11295,Male,1,No,No,4,Yes,DSL,No,No,One year,Yes,Bank transfer,47.28,163.53
+11296,Female,0,Yes,No,59,Yes,No,No internet service,No internet service,Month-to-month,No,Electronic check,33.66,1958.44
+11297,Female,0,No,No,64,Yes,DSL,Yes,No,One year,No,Electronic check,64.83,4147.87
+11298,Female,1,No,No,21,Yes,DSL,Yes,No,Month-to-month,Yes,Bank transfer,57.03,1197.17
+11299,Female,0,Yes,No,21,Yes,DSL,Yes,Yes,Two year,No,Mailed check,47.89,990.07
+11300,Male,0,No,No,42,Yes,No,No internet service,No internet service,One year,Yes,Electronic check,18.0,763.23
